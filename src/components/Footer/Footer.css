@@ -23,18 +23,40 @@
   gap: 1rem;
 }
 
+
 .footer-socials a {
-  color: #1a1a1a; 
-  background-color: #FFC107; /* Yellow background for icons */
-  width: 30px;
-  height: 30px;
+  color: #fff;
+  background-color: #24292e; /* Default: GitHub color, overridden for others */
+  width: 32px;
+  height: 32px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
   text-decoration: none;
-  transition: transform 0.2s;
-  font-size: 0.9rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-size: 1.2rem;
+  outline: none;
+}
+
+/* Specific icon backgrounds for each social */
+.footer-socials a[aria-label*="GitHub"] {
+  background-color: #24292e;
+}
+.footer-socials a[aria-label*="Twitter"] {
+  background-color: #000;
+}
+.footer-socials a[aria-label*="LinkedIn"] {
+  background-color: #0077b5;
+}
+
+.footer-socials a:focus {
+  box-shadow: 0 0 0 3px #FFC107;
+}
+
+.footer-socials a:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
 
 .footer-socials a:hover {
